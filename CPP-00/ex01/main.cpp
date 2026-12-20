@@ -11,14 +11,11 @@ int	main(void)
 		std::cout << "Type a command: ";
 		if (!std::getline(std::cin, cmd))
 		{
-			std::cout << "\n";
-			return (0);
+			std::cout << std::endl;
+			exit = true;
 		}
-		if (cmd == "EXIT")
-		{
-			std::cout << "Bye Bye!\n";
-			return (0);
-		}
+		else if (cmd == "EXIT")
+			exit = true;
 	}
 	return (0);
 }
