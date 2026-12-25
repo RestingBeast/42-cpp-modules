@@ -1,10 +1,19 @@
 #include <iostream>
-#include <string>
+#include "phonebook.hpp"
+
+void	add_contact()
+{
+}
+
+void	search_contact()
+{
+}
 
 int	main(void)
 {
 	std::string	cmd;
-	bool	exit = false;
+	PhoneBook pb = PhoneBook();
+	bool		exit = false;
 
 	while (exit != true)
 	{
@@ -14,6 +23,10 @@ int	main(void)
 			std::cout << std::endl;
 			exit = true;
 		}
+		else if (cmd == "ADD")
+			exit = false;
+		else if (cmd == "SEARCH")
+			exit = false;
 		else if (cmd == "EXIT")
 			exit = true;
 	}

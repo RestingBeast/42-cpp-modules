@@ -1,7 +1,9 @@
 NAME = phonebook
 C++ = c++
 FLAG = -Wall -Wextra -Werror -std=c++98
-SRC = ./main.cpp
+SRC = ./main.cpp \
+	  ./contact.cpp \
+	  ./phonebook.cpp
 OBJ = $(SRC:.cpp=.o)
 
 all: $(NAME)
